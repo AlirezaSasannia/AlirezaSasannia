@@ -1,7 +1,5 @@
-<!-- Research Banner -->
-
 <p align="center">
-  <img src="./Classical Mind Meets Machine Learning.png" alt="Understanding Intelligence" width="100%">
+  <img src="./Classical Mind Meets Machine Learning.png" alt="Scientific collage exploring cognition, neural computation, and mathematical representations" width="100%">
 </p>
 
 <h1 align="center">Alireza Sasannia</h1>
@@ -15,61 +13,44 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/alireza-sasannia">
-    LinkedIn
-  </a>
+  <a href="https://www.linkedin.com/in/alireza-sasannia">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://orcid.org/0009-0007-1372-8147">ORCID</a>
 </p>
 
 ---
 
 ## About
 
-I am a Computer Engineering undergraduate at Shahid Bahonar University of Kerman, pursuing interdisciplinary research in artificial intelligence.
+I am a Computer Engineering undergraduate at Shahid Bahonar University of Kerman, conducting interdisciplinary research at the intersection of artificial intelligence, mathematics, cognitive science, and biologically inspired computation.
 
-My research focuses on understanding the mechanisms underlying intelligent systems, particularly the relationship between internal computation, reasoning, observable behavior, and adaptation.
+My research is driven by a fundamental question: how can we better understand the internal mechanisms, reasoning processes, and adaptive behavior of intelligent systems?
 
-I approach these questions through mathematical analysis, computational modeling, controlled experimentation, and perspectives from cognitive science and neuroscience.
+I approach this question through mathematical analysis, computational modeling, controlled experimentation, and empirical evaluation, with an emphasis on scientific rigor and reproducibility.
 
 ## Research Directions
 
 | Research Area | Focus |
 | :--- | :--- |
-| **Mechanistic Interpretability** | Internal representations, neural computation, and model interventions |
+| **Mechanistic Interpretability** | Internal representations, neural computation, and causal interventions |
 | **Neural Network Dynamics** | Spectral properties, stability, and functional behavior |
-| **AI Alignment & Reasoning** | Internal model processes, reasoning, and behavioral alignment |
-| **Cognitive AI** | Cognitive architectures and dual-process theories of intelligence |
-| **Bio-Inspired Learning** | Reinforcement learning, neuromodulation, and adaptive mechanisms |
+| **AI Alignment & Reasoning** | Internal model processes, reasoning mechanisms, and behavioral alignment |
+| **Cognitive AI** | Cognitive architectures, dual-process theories, and computational models of reasoning |
+| **Bio-Inspired Learning** | Neuromodulation, adaptive reinforcement learning, and biologically inspired mechanisms |
 
 ## Selected Research
 
 ### [Bio-RL](https://github.com/AlirezaSasannia/Bio-RL-Public)
 
-A research framework exploring biologically inspired mechanisms for adaptive reinforcement learning, with an emphasis on neuromodulation and computational modeling.
+A collaborative research framework investigating biologically inspired mechanisms for adaptive reinforcement learning, with an emphasis on neuromodulation and computational modeling.
 
-**Research areas:** Reinforcement Learning · Neuromodulation · Bio-Inspired AI · Adaptive Learning
-
-## Research Methodology
-
-- Mathematical and theoretical investigation
-- Computational modeling and implementation
-- Controlled experiments and ablation studies
-- Empirical and statistical evaluation
-- Reproducible scientific research
+`Reinforcement Learning` `Neuromodulation` `Bio-Inspired AI` `Adaptive Learning`
 
 ## Research Availability
 
-My ongoing work spans several directions in artificial intelligence.
+Additional research projects are currently in progress. Associated code, experimental frameworks, and reproducibility materials are released in accordance with publication timelines and collaboration agreements.
 
-Research code, experimental frameworks, and reproducibility materials are released in accordance with publication timelines and collaboration agreements.
+## Collaboration
 
-## Connect
+I welcome scientific discussions and research collaborations with individuals and groups interested in the foundations of artificial intelligence, learning, and cognition.
 
-I welcome scientific discussions and research collaborations in artificial intelligence, machine learning, and the foundations of intelligent systems.
-
-[LinkedIn](https://www.linkedin.com/in/alireza-sasannia)
-
----
-
-<p align="center">
-  <em>Exploring the foundations of intelligence.</em>
-</p>
